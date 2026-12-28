@@ -1,0 +1,23 @@
+{
+  "name": "umcs-projektzesp",
+  "version": "0.1.0",
+  "description": "Aplikacja webowa z kalendarzem leków, przypomnieniami i panelem lekarza.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/db/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "fullcalendar": "^7.2.0",
+    "helmet": "^9.0.0",
+    "zod": "^4.6.7"
+  }
+}

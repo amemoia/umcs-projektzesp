@@ -1,0 +1,15 @@
+# Environment & local secrets
+.env
+.env.local
+
+# SQLite database files (contains personal/health data - never commit!)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

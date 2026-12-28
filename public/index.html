@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedCalendar - Kalendarz leków i przypomnienia</title>
+    <link rel="stylesheet" href="/vendor/fullcalendar/skeleton.css" />
+    <link rel="stylesheet" href="/vendor/fullcalendar/themes/classic/theme.css" />
+    <link rel="stylesheet" href="/vendor/fullcalendar/themes/classic/palette.css" />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/base.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <strong class="brand">MedCalendar</strong>
+        <nav id="main-nav" class="nav" hidden aria-label="Nawigacja główna"></nav>
+        <div id="user-bar" class="user-bar" hidden>
+          <span id="user-badge" class="badge"></span>
+          <span id="user-name"></span>
+          <button type="button" id="logout-btn" class="btn btn-secondary">Wyloguj się</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="reminder-banner" class="reminder-banner" role="status" aria-live="polite" hidden></div>
+
+    <main id="app-root" class="container">
+      <p class="muted">Ładowanie…</p>
+    </main>
+
+    <dialog id="confirm-dialog" class="dialog">
+      <form method="dialog">
+        <h3 id="confirm-title">Potwierdź działanie</h3>
+        <p id="confirm-message"></p>
+        <div class="dialog-actions">
+          <button type="submit" value="cancel" class="btn btn-secondary">Anuluj</button>
+          <button type="submit" value="confirm" class="btn btn-danger">Potwierdź</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="/vendor/temporal-polyfill/global.js"></script>
+    <script src="/vendor/fullcalendar/all/global.js"></script>
+    <script src="/vendor/fullcalendar/themes/classic/global.js"></script>
+    <script src="/vendor/fullcalendar/locales/pl/global.js"></script>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
